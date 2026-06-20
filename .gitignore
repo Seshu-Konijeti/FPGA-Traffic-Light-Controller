@@ -1,0 +1,34 @@
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.pb
+*.dcp
+*.xpr
+.Xil/
+vivado/
+vivado.jou
+vivado.log
+
+# Simulation outputs (VCD kept, binary sim outputs ignored)
+simulation/traffic_light_sim
+*.vvp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Bitstream (too large for git, use Releases)
+*.bit
+*.bin
+
+# Synthesis reports (optional — include if you want)
+# reports/*.rpt
