@@ -335,9 +335,9 @@ After completing this project, you will be able to:
 
 ## 👤 Author
 
-**[Your Name]**  
-B.Tech / M.Tech — Electronics / VLSI / ECE  
-[LinkedIn](https://linkedin.com) | [GitHub](https://github.com)
+**K.V.Seshu Babu**  
+GitHub: [@GIT PROFILE](https://github.com/seshu-8) 
+Linkedin:[@Linkedin profile](https://www.linkedin.com/in/seshu-babu-konijeti-74968b2b9?utm_source=share_via&utm_content=profile&utm_medium=member_android) 
 
 ---
 
