@@ -336,7 +336,7 @@ After completing this project, you will be able to:
 ## 👤 Author
 
 **K.V.Seshu Babu**  
-GitHub: [@GIT PROFILE](https://github.com/seshu-8) 
+GitHub: [@GIT PROFILE](https://github.com/Seshu-Konijeti) 
 Linkedin:[@Linkedin profile](https://www.linkedin.com/in/seshu-babu-konijeti-74968b2b9?utm_source=share_via&utm_content=profile&utm_medium=member_android) 
 
 ---
